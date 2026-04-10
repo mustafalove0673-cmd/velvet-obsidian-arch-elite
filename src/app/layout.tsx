@@ -7,16 +7,16 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "ÜREKOL GÜ İNŞAAT | Premium Yapı & Mimari Projeler",
-  description: "ÜREKOL GÜ İNŞAAT - Türkiye'nin önde gelen inşaat şirketi. Konut, ticari, villa ve mimari projelerde 20+ yıllık tecrübe, kaliteli malzeme, zamanında teslimat.",
-  keywords: ["inşaat", "mimari", "konut", "villa", "ticari yapı", "proje", "Ürekol Gü", "yapı", "taşeron", "anahtar teslim"],
+  title: "STONECRAFT | Doğal Taş & Premium Mimari Tasarım",
+  description: "Stonecraft - Doğal taş ürünleri, premium mimari kaplamalar ve özel tasarım çözümleri. 25 yılı aşkın tecrübe ile doğanın zarafetini mekanlarınıza taşıyoruz.",
+  keywords: ["doğal taş", "mermer", "granit", "mimari tasarım", "kaplama", "dekorasyon", "stonecraft"],
   icons: { icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="tr" suppressHydrationWarning>
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased bg-[#0A0A0A] text-[#F5F0E8] overflow-x-hidden`}>
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased bg-[#F5F2ED] text-[#2C2C2C] overflow-x-hidden`}>
         {children}
         <Toaster />
       </body>
